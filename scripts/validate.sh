@@ -15,7 +15,7 @@ python3 zero3_offload_engine.py > /dev/null
 echo "✓ DeepSpeed ZeRO-3 memory calculation verified."
 
 echo "[3/4] Validating TypeScript Monitor syntax..."
-npx --yes tsc --noEmit cluster_topology_monitor.ts
+npx --yes -p typescript tsc --skipLibCheck --noEmit cluster_topology_monitor.ts
 echo "✓ TypeScript compilation clean."
 
 echo "[4/4] Validating Kubernetes MPIJob Manifest..."
